@@ -1,0 +1,6 @@
+# 個人檔案包含隱私資訊，預設忽略以免誤推至 GitHub
+references/profile.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
